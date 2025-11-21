@@ -348,6 +348,27 @@ h2::after {
     margin: 0;
 }
 
+/* Tombol Tambah ke Pesanan */
+.add-to-order-btn {
+    display: block;
+    width: calc(100% - 40px);
+    margin: 0 auto 15px;
+    padding: 10px 15px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-light);
+    color: var(--text-primary);
+    border-radius: var(--radius-small);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.add-to-order-btn:hover {
+    background: var(--accent-hover);
+    border-color: var(--border-hover);
+    transform: scale(1.02); /* Efek hover pada tombol */
+}
+
 /* Forms */
 .reservation-form,
 .contact-form {
@@ -454,6 +475,52 @@ button:hover, .submit-btn:hover {
     margin-bottom: 15px;
 }
 
+/* Tampilan Pesanan di Form Reservasi */
+.order-list-display {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-small);
+    padding: 15px;
+    min-height: 60px;
+}
+
+.order-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.remove-item-btn {
+    background: var(--bg-main);
+    border: 1px solid var(--border-light);
+    color: var(--text-primary);
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.remove-item-btn:hover {
+    background: var(--accent-hover);
+}
+
 /* Testimonials */
 .testimonials-grid {
     display: grid;
@@ -534,4 +601,3 @@ footer {
 .hidden {
     display: none !important;
 }
-
